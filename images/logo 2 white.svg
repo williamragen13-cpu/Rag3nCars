@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="799.82001"
+   height="184.37236"
+   viewBox="0 0 211.61904 48.781853"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <rect
+       x="111.5798"
+       y="650.65814"
+       width="622.42706"
+       height="345.49408"
+       id="rect3" />
+    <rect
+       x="-2.6886699"
+       y="315.9187"
+       width="806.60095"
+       height="133.08916"
+       id="rect2" />
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-0.04739753,-7.5750271)">
+    <g
+       id="g6"
+       style="fill:#ffffff;stroke:#ffffff;stroke-width:1.08378;stroke-opacity:1"
+       transform="matrix(0.85136328,0,0,1,27.26122,-67.799479)">
+      <text
+         xml:space="preserve"
+         transform="matrix(2.0801402,0,0,2.1388212,3.9054194,-603.78055)"
+         id="text1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.4048px;font-family:'Palatino Linotype';-inkscape-font-specification:'Palatino Linotype, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:0.733435;stroke-dashoffset:73.3266;stroke-opacity:1"><tspan
+           x="-2.6894531"
+           y="334.01202"
+           id="tspan1">  ag  n Cars</tspan></text>
+      <g
+         id="g5"
+         transform="matrix(0.36294454,0,0,0.51749432,-43.022599,-21.320428)"
+         style="fill:#ffffff;stroke:#ffffff;stroke-width:2.50075;stroke-opacity:1">
+        <path
+           id="text2"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:211.251px;font-family:'Mongolian Baiti';-inkscape-font-specification:'Mongolian Baiti, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect3);fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:4.20252;stroke-dashoffset:73.3266;stroke-opacity:1"
+           d="m 115.19018,704.89482 v 3.81642 h 5.2607 c 5.29503,0 9.28373,1.51295 11.96563,4.53868 1.92547,2.13176 2.88802,7.59864 2.88802,16.40077 v 75.57939 h 19.70165 v -25.86167 c 1.10027,0.0688 2.16615,0.13809 3.19765,0.20686 h 2.88802 3.71341 c 1.4441,-0.0688 3.06007,-0.13809 4.848,-0.20686 l 47.3459,65.3971 h 37.34024 v -3.81641 c -7.56432,-0.8252 -13.75296,-2.75061 -18.56662,-5.77634 -4.67613,-2.95697 -10.34941,-9.07721 -17.01977,-18.3607 L 189.87068,776.6871 c 5.84516,-1.30657 10.93405,-3.09507 15.26634,-5.36436 4.3323,-2.2693 7.90811,-4.95119 10.72754,-8.04568 2.8882,-3.0945 5.01997,-6.4982 6.3953,-10.21159 1.37533,-3.78217 2.06305,-7.83922 2.06305,-12.17152 0,-3.98846 -0.68772,-7.73616 -2.06305,-11.24326 -1.30657,-3.5071 -3.12877,-6.67076 -5.46684,-9.49019 -2.2693,-2.81944 -4.95116,-5.26043 -8.04565,-7.32342 -3.02573,-2.063 -6.29241,-3.61061 -9.79951,-4.64211 -7.15173,-2.20053 -18.08539,-3.30015 -32.80144,-3.30015 z m 56.01037,7.83883 c 4.40107,0 8.42407,0.72181 12.0687,2.16591 3.7134,1.4441 6.87675,3.47349 9.48988,6.08662 2.68189,2.61313 4.74463,5.74128 6.18873,9.38591 1.4441,3.57586 2.16655,7.53066 2.16655,11.86295 0,4.40107 -0.85965,8.49192 -2.57882,12.27408 -1.6504,3.7134 -4.16032,6.94552 -7.52989,9.69619 -3.36956,2.75066 -7.59879,4.91696 -12.68752,6.49859 -5.01996,1.51287 -10.86517,2.26934 -17.53553,2.26934 h -2.37269 c -0.96273,-0.0688 -2.09721,-0.10342 -3.40378,-0.10342 v -58.17625 c 3.43833,-0.68766 6.49835,-1.16859 9.18025,-1.44365 2.6819,-0.34384 5.01989,-0.51627 7.01412,-0.51627 z"
+           transform="matrix(1.2033304,0,0,0.59957592,-105.61696,-234.52593)" />
+        <path
+           id="path5"
+           style="fill:#ffffff;stroke:#ffffff;stroke-width:3.56964;stroke-dashoffset:73.3266;stroke-opacity:1"
+           d="m 88.481335,262.73648 c 0,0 -12.339074,0.41415 -16.049444,3.11903 -3.314237,2.41609 -2.587531,9.55123 -2.587531,9.55123 0,0 -1.412062,-7.40946 -5.385008,-9.67265 -3.76063,-2.14225 -14.66743,-2.10325 -14.66743,-2.10325 0,0 10.809543,0.0788 14.33258,-2.12913 4.032086,-2.52696 4.304392,-10.54113 4.304392,-10.54113 0,0 -0.05417,7.98028 4.041123,10.35335 4.015418,2.32678 16.011318,1.42255 16.011318,1.42255 z" />
+      </g>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:45.1226px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:1.54702;stroke-dashoffset:73.3266;stroke-opacity:1"
+         x="67.816437"
+         y="111.38274"
+         id="text5"
+         transform="scale(0.99628378,1.0037301)"><tspan
+           id="tspan5"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:45.1226px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;stroke:#ffffff;stroke-width:1.54702;stroke-opacity:1"
+           x="67.816437"
+           y="111.38274">3</tspan></text>
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:1.54702;stroke-dashoffset:73.3266;stroke-opacity:1"
+         id="rect5"
+         width="27.078093"
+         height="1.067066"
+         x="14.703879"
+         y="118.08863" />
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:1.54702;stroke-dashoffset:73.3266;stroke-opacity:1"
+         id="rect6"
+         width="147.47545"
+         height="1.067066"
+         x="67.953346"
+         y="118.25504" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1500mm"
+   height="900mm"
+   viewBox="0 0 1500 900"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <rect
+       x="1035"
+       y="1215"
+       width="10"
+       height="20"
+       id="rect3" />
+    <rect
+       x="990"
+       y="1195"
+       width="1675"
+       height="1195"
+       id="rect2" />
+    <rect
+       x="840"
+       y="1125"
+       width="920"
+       height="860"
+       id="rect1" />
+  </defs>
+  <g
+     id="layer1">
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text1"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect1);display:inline;fill:#00ffff;stroke-width:37.7953;stroke-dashoffset:73.3266" />
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text3"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect3);display:inline;fill:#28220b;stroke-width:37.7953;stroke-dashoffset:73.3266" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke-width:49.9999;stroke-dasharray:none;stroke-dashoffset:73.3266"
+       d="M 641.51099,1024.5887 Z"
+       id="path5" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke-width:49.9999;stroke-dasharray:none;stroke-dashoffset:73.3266"
+       d="M 640.18789,1036.0253 Z"
+       id="path7" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke-width:49.9999;stroke-dasharray:none;stroke-dashoffset:73.3266"
+       d="M 631.88725,1021.4992 Z"
+       id="path8" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke-width:49.9999;stroke-dasharray:none;stroke-dashoffset:73.3266"
+       d="m 609.57925,1037.5817 h 31.64623"
+       id="path9" />
+    <g
+       id="g28"
+       transform="translate(269.93097,72.025401)"
+       style="fill:#000000">
+      <text
+         xml:space="preserve"
+         transform="matrix(18.324418,0,0,14.357468,-18051.949,-16873.144)"
+         id="text2"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);display:inline;fill:#000000;stroke-width:0.616521;stroke-dashoffset:73.3266"><tspan
+           x="990"
+           y="1206.0242"
+           id="tspan1"> ag3n Cars
+</tspan></text>
+      <g
+         id="g25"
+         transform="matrix(0.89345964,0,0,1.015609,-543.36445,-534.77)"
+         style="stroke-width:1.04979;fill:#000000">
+        <path
+           id="text19"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:297.943px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:52.489;stroke-dasharray:none;stroke-dashoffset:73.3266"
+           d="m 485.9751,931.08291 v 3.34631 c 5.52824,0.29096 10.03851,1.06708 13.53003,2.3279 3.49152,1.26083 6.54644,3.2973 9.16508,6.10991 3.10357,3.10358 5.18857,7.03178 6.25542,11.78413 1.06685,4.75235 1.6005,12.12332 1.6005,22.11294 v 90.4235 h 31.86019 v -34.7051 h 7.1285 c 4.3644,0 8.04987,0.4366 11.05645,1.3094 3.00659,0.7759 5.81903,2.134 8.43767,4.0737 5.14029,3.8795 10.8143,11.1051 17.02145,21.6767 6.20714,10.6685 12.36567,22.9368 18.47583,36.8059 l 10.18337,23.1313 c 0.67891,1.4548 2.23071,4.8493 4.65538,10.1836 h 48.29944 v -3.3457 c -3.97646,-0.388 -7.12829,-1.1641 -9.45596,-2.3279 -2.2307,-1.1638 -4.55862,-3.2492 -6.98329,-6.2558 -3.00658,-3.6854 -6.74073,-9.6013 -11.20211,-17.7482 -4.3644,-8.2438 -10.86232,-21.24 -19.49413,-38.9885 -3.68549,-7.759 -6.4497,-13.1417 -8.29245,-16.1483 -1.84275,-3.1036 -3.87951,-5.6737 -6.11021,-7.7104 -2.81261,-2.6187 -7.12818,-5.1406 -12.94738,-7.5653 7.08003,-1.5518 12.70492,-3.2005 16.87534,-4.9462 4.26741,-1.7458 8.14714,-3.9764 11.63866,-6.6921 11.44442,-9.1167 17.16666,-21.24025 17.16666,-36.37016 0,-10.1836 -2.66731,-19.1062 -8.00158,-26.76815 -5.23728,-7.75893 -12.65689,-13.57828 -22.25857,-17.45774 -8.53483,-3.39453 -20.31868,-5.43101 -35.35161,-6.10991 -3.6855,-0.097 -11.39582,-0.14583 -23.13121,-0.14583 z m 62.41122,4.50996 h 5.96454 c 10.37758,0 18.37906,0.67903 24.00428,2.03684 5.62523,1.26083 10.47444,3.54032 14.54788,6.83787 5.23728,4.36439 9.31081,9.94072 12.22041,16.72979 3.00658,6.69208 4.50971,13.86947 4.50971,21.53141 0,14.35403 -5.09169,26.37992 -15.27529,36.07852 -4.55837,4.2674 -9.45626,7.08 -14.69354,8.4378 -5.14029,1.3578 -13.72364,2.0369 -25.74999,2.0369 h -5.528 z"
+           transform="scale(1.1565491,0.86464123)" />
+        <path
+           id="path25"
+           style="fill:#000000;stroke-width:52.489;stroke-dashoffset:73.3266"
+           d="m 646.14869,953.29149 c 0,0 -18.126,0.99278 -23.94415,6.92391 -5.62307,5.73227 -6.24549,23.26573 -6.24549,23.26573 0,0 0.53201,-15.79336 -4.21022,-21.23047 -6.02113,-6.90339 -25.97941,-8.95917 -25.97941,-8.95917 0,0 17.22302,0.14891 22.92652,-5.22786 6.30549,-5.94428 7.26311,-24.96178 7.26311,-24.96178 0,0 0.74432,19.79446 6.5847,23.94415 6.70142,4.76147 23.60494,6.24549 23.60494,6.24549 z" />
+      </g>
+      <rect
+         style="fill:#000000;fill-opacity:1;stroke-width:49.9999;stroke-dasharray:none;stroke-dashoffset:73.3266"
+         id="rect25"
+         width="665.63593"
+         height="4.1776314"
+         x="330.0329"
+         y="452.57675" />
+      <rect
+         style="fill:#000000;fill-opacity:1;stroke-width:49.9998;stroke-dasharray:none;stroke-dashoffset:73.3266"
+         id="rect26"
+         width="118.36619"
+         height="4.1776314"
+         x="115.58114"
+         y="452.57675" />
+    </g>
+    <g
+       id="g27"
+       transform="matrix(0.89345964,0,0,1.015609,-899.85568,-296.645)"
+       style="stroke-width:1.04979">
+      <path
+         id="path26"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:297.943px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#24221c;fill-opacity:1;stroke-width:52.489;stroke-dasharray:none;stroke-dashoffset:73.3266"
+         d="m 485.9751,931.08291 v 3.34631 c 5.52824,0.29096 10.03851,1.06708 13.53003,2.3279 3.49152,1.26083 6.54644,3.2973 9.16508,6.10991 3.10357,3.10358 5.18857,7.03178 6.25542,11.78413 1.06685,4.75235 1.6005,12.12332 1.6005,22.11294 v 90.4235 h 31.86019 v -34.7051 h 7.1285 c 4.3644,0 8.04987,0.4366 11.05645,1.3094 3.00659,0.7759 5.81903,2.134 8.43767,4.0737 5.14029,3.8795 10.8143,11.1051 17.02145,21.6767 6.20714,10.6685 12.36567,22.9368 18.47583,36.8059 l 10.18337,23.1313 c 0.67891,1.4548 2.23071,4.8493 4.65538,10.1836 h 48.29944 v -3.3457 c -3.97646,-0.388 -7.12829,-1.1641 -9.45596,-2.3279 -2.2307,-1.1638 -4.55862,-3.2492 -6.98329,-6.2558 -3.00658,-3.6854 -6.74073,-9.6013 -11.20211,-17.7482 -4.3644,-8.2438 -10.86232,-21.24 -19.49413,-38.9885 -3.68549,-7.759 -6.4497,-13.1417 -8.29245,-16.1483 -1.84275,-3.1036 -3.87951,-5.6737 -6.11021,-7.7104 -2.81261,-2.6187 -7.12818,-5.1406 -12.94738,-7.5653 7.08003,-1.5518 12.70492,-3.2005 16.87534,-4.9462 4.26741,-1.7458 8.14714,-3.9764 11.63866,-6.6921 11.44442,-9.1167 17.16666,-21.24025 17.16666,-36.37016 0,-10.1836 -2.66731,-19.1062 -8.00158,-26.76815 -5.23728,-7.75893 -12.65689,-13.57828 -22.25857,-17.45774 -8.53483,-3.39453 -20.31868,-5.43101 -35.35161,-6.10991 -3.6855,-0.097 -11.39582,-0.14583 -23.13121,-0.14583 z m 62.41122,4.50996 h 5.96454 c 10.37758,0 18.37906,0.67903 24.00428,2.03684 5.62523,1.26083 10.47444,3.54032 14.54788,6.83787 5.23728,4.36439 9.31081,9.94072 12.22041,16.72979 3.00658,6.69208 4.50971,13.86947 4.50971,21.53141 0,14.35403 -5.09169,26.37992 -15.27529,36.07852 -4.55837,4.2674 -9.45626,7.08 -14.69354,8.4378 -5.14029,1.3578 -13.72364,2.0369 -25.74999,2.0369 h -5.528 z"
+         transform="scale(1.1565491,0.86464123)" />
+      <path
+         id="path27"
+         style="fill:#24221c;stroke-width:52.489;stroke-dashoffset:73.3266"
+         d="m 646.14869,953.29149 c 0,0 -18.126,0.99278 -23.94415,6.92391 -5.62307,5.73227 -6.24549,23.26573 -6.24549,23.26573 0,0 0.53201,-15.79336 -4.21022,-21.23047 -6.02113,-6.90339 -25.97941,-8.95917 -25.97941,-8.95917 0,0 17.22302,0.14891 22.92652,-5.22786 6.30549,-5.94428 7.26311,-24.96178 7.26311,-24.96178 0,0 0.74432,19.79446 6.5847,23.94415 6.70142,4.76147 23.60494,6.24549 23.60494,6.24549 z" />
+    </g>
+  </g>
+</svg>
