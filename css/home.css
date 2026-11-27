@@ -1,0 +1,625 @@
+/* 1. LAYOUT OVERFLOW RESET */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  color: #141414;
+}
+
+/* 2. NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #000000;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #f9f9f9;
+  font-weight: 500;
+  margin: 0;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: rgb(255, 2, 2);
+}
+
+/* 3. HERO BANNER */
+.banner {
+  position: relative;
+  width: 100%;
+  margin-top: 60px;
+  height: 80vh;
+  min-height: 450px;
+  overflow: hidden;
+  background-color: #141414;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 65%;
+  display: block;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.text-overlay {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  color: white;
+  text-align: center;
+  width: 90%;
+}
+
+.text-overlay h1 {
+  margin: 0 0 12px 0;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+}
+
+.text-overlay p {
+  margin: 0;
+  font-size: clamp(0.95rem, 1.8vw, 1.25rem);
+  font-weight: 400;
+}
+
+.highlight {
+  color: red;
+}
+
+/* 4. GENERAL HEADINGS & INTRO */
+h1 {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.p1 {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+  padding: 0 20px;
+  color: #444444;
+  line-height: 1.6;
+}
+
+/* 5. FEATURED CAR OF THE MONTH */
+.featured-section {
+  padding: 50px 20px;
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+}
+
+.featured-box {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  max-width: 1300px;
+  width: 100%;
+  background-color: #141414;
+  border-left: 6px solid red;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.featured-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  background-color: #222222;
+  overflow: hidden;
+}
+
+.featured-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.featured-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: red;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+  z-index: 2;
+}
+
+.featured-info {
+  padding: 35px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  background-color: #141414;
+}
+
+.featured-label {
+  color: red;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  margin: 0 0 8px 0;
+}
+
+.featured-info h2 {
+  margin: 0 0 15px 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-align: left;
+}
+
+.featured-desc {
+  color: #cccccc;
+  line-height: 1.6;
+  margin: 0 0 25px 0;
+  font-size: 0.98rem;
+}
+
+.featured-stats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 22px;
+  padding-top: 15px;
+  border-top: 1px solid #2c2c2c;
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.stat-text {
+  font-size: 0.75rem;
+  color: #888888;
+  text-transform: uppercase;
+}
+
+.featured-btn {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 5px;
+  transition: background 0.2s ease;
+}
+
+.featured-btn:hover {
+  background-color: #cc0000;
+}
+
+/* 6. STAGGERED SECTIONS & SIDE-BY-SIDE ARTICLES */
+.staggered-section {
+  max-width: 1300px;
+  width: 95%;
+  margin: 40px auto 60px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.stagger-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.stagger-row.row-reverse {
+  flex-direction: row-reverse;
+}
+
+.stagger-box {
+  flex: 0 0 55%;
+  background-color: #141414;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s ease;
+}
+
+.stagger-box:hover {
+  transform: translateY(-4px);
+}
+
+.box-left {
+  border-left: 6px solid red;
+}
+
+.box-right {
+  border-right: 6px solid red;
+}
+
+.stagger-img-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  background-color: #222222;
+}
+
+.stagger-img-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.stagger-img-link:hover img {
+  transform: scale(1.05);
+}
+
+.click-tag {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: red;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.stagger-content {
+  padding: 22px 26px;
+  color: #ffffff;
+  text-align: left;
+}
+
+.stagger-label {
+  color: red;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+}
+
+.stagger-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+.stagger-content p {
+  margin: 0;
+  color: #cccccc;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+/* Text Article in the Open 45% Space */
+.stagger-article {
+  flex: 1;
+  text-align: left;
+  padding: 10px 5px;
+}
+
+.article-tag {
+  display: inline-block;
+  color: red;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.stagger-article h2 {
+  margin: 0 0 14px 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #141414;
+  line-height: 1.2;
+}
+
+.stagger-article p {
+  margin: 0 0 20px 0;
+  color: #444444;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.read-more-link {
+  display: inline-block;
+  color: #141414;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  border-bottom: 2px solid red;
+  padding-bottom: 3px;
+  transition: color 0.2s ease;
+}
+
+.read-more-link:hover {
+  color: red;
+}
+
+/* 7. GOSSIP / STREET TALK SECTION */
+.gossip-section {
+  max-width: 1300px;
+  width: 95%;
+  margin: 40px auto;
+}
+
+.gossip-box {
+  background-color: #141414;
+  border: 1px solid #2a2a2a;
+  border-top: 4px solid red;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+}
+
+.gossip-header {
+  background-color: #0d0d0d;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-bottom: 1px solid #262626;
+}
+
+.live-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: red;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+}
+
+.pulse-dot {
+  width: 9px;
+  height: 9px;
+  background-color: red;
+  border-radius: 50%;
+  display: inline-block;
+  animation: pulse 1.4s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(255, 0, 0, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+}
+
+.gossip-time {
+  color: #888888;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.gossip-body {
+  display: grid;
+  grid-template-columns: 500px 1fr;
+}
+
+.gossip-image {
+  position: relative;
+  min-height: 230px;
+  background-color: #222222;
+}
+
+.gossip-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sighting-tag {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  border: 1px solid red;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.gossip-content {
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.gossip-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.gossip-text {
+  color: #cccccc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
+
+.gossip-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 15px;
+  border-top: 1px solid #262626;
+}
+
+.gossip-source {
+  font-size: 0.82rem;
+  color: #999999;
+}
+
+.gossip-source strong {
+  color: #ffffff;
+}
+
+.gossip-btn {
+  background-color: transparent;
+  color: red;
+  border: 1px solid red;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+.gossip-btn:hover {
+  background-color: red;
+  color: white;
+}
+
+/* 8. SPONSOR BANNER */
+.sponsor-banner {
+  max-width: 1300px;
+  width: 95%;
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+  text-align: center;
+}
+
+.sponsor-label {
+  font-size: 0.72rem;
+  color: #8a94a6;
+  letter-spacing: 3px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.sponsor-box {
+  background-color: #141414;
+  color: #ffffff;
+  border: 2px dashed #444444;
+  padding: 2.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.sponsor-box h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.sponsor-box span,
+.sponsor-box p {
+  margin: 0;
+  color: #cccccc;
+  font-size: 0.95rem;
+}
+
+.sponsor-box a {
+  color: red;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.sponsor-box a:hover {
+  text-decoration: underline;
+}
+
+/* 9. FOOTER */
+footer {
+  text-align: center;
+  padding: 1.2rem;
+  color: #555555;
+  font-size: 0.9rem;
+}
+
+/* 10. MOBILE & TABLET RESPONSIVENESS */
+@media (max-width: 900px) {
+  .navbar {
+  padding: 0 15px;
+}
+.nav {
+gap: 14px;
+font-size: 0.9rem;
+}
+.featured-box,
+.gossip-body {
+grid-template-columns: 1fr;
+}
+.stagger-row,
+.stagger-row.row-reverse {
+flex-direction: column;
+gap: 20px;
+}
+.stagger-box {
+width: 100%;
+flex: none;
+}
+}
