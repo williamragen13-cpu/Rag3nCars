@@ -1,0 +1,75 @@
+ *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html,body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #000000; 
+  z-index: 1000;             
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #f9f9f9;
+  font-weight: 500;
+  margin: 0;
+}
+
+.nav a:hover {
+  color: rgb(255, 2, 2);
+}
+
+        /* 3. THE NO-ZOOM HEAD BANNER SYSTEM (The Core Fix) */
+        .banner {
+            width: 100%;
+            margin-top: 60px;        /* Moves banner down exactly past the fixed 60px navbar */
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .banner-image {
+            width: 100%;             /* Spans exactly 100% of the screen width */
+            height: auto;            /* FIX: Removes the 20% limit so the image never zooms or crops */
+            display: block;
+        }
+
+        /* Rest of the page content */
+        .main-content {
+            padding: 40px 30px;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        footer {
+             text-align: center;
+             padding: 1.0rem;
+        }
+
+        footer p {
+            color: #000;
+        }

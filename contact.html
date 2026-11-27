@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Rag3nCars | Contacts</title>
+    </head>
+    <body>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logo 3 white.svg" alt="Company Name Logo" height="40" width="auto" class="nav-logo">
+            </a>
+            <div class="nav">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="News.html">News</a>
+                <a href="About.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+
+        <main>
+            <h1>Contact us</h1>
+            <p class="cc">Want to chat about the car site, Advertise with us, Collaboration or sponsorship, or get me to build a custom web<br> project for your brand—drop a line below.</p>
+
+            <!-- Unified Thin-Border Box for Get In Touch & Send a Message -->
+            <div class="contact-outline-box">
+                <div class="get-in-touch-side">
+                    <h3>Get In Touch</h3>
+                    <p class="cc">Inquiries , collaborations, or website builds, Suggestions - your feedback is highly valued.</p>
+
+                    <div class="direct-details">
+                        <p><strong>Email:</strong> <a href="mailto:williamragen13@gmail.com">williamragen13@gmail.com</a></p>
+                        <p><strong>Phone:</strong> <a href="tel:+254141224998">+254 141 224 998</a></p>
+                        <p><strong>Response Time:</strong> Within 24–48 hours</p>
+                    </div>
+                </div>
+
+                <section class="contact-form-side">
+                    <h3><strong>SEND A MESSAGE</strong></h3>
+                    <form action="#" method="POST" class="unified-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your Email Address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell me about your car, your feedback, or the website you want built..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer-banner">
+            <div class="banner-content">
+                <h2><strong>LET'S WORK<br>TOGETHER</strong></h2>
+    
+                <div class="contact-links">
+                    <a href="mailto:williamragen13@gmail.com" class="btn">Email</a>
+                    <a href="tel:+254141224998" class="btn">Call</a>
+                    <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn">WhatsApp</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn">Instagram</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
+                </div>
+            </div>
+        </footer>
+
+        <footer class="copyright">
+            <p>&copy;2026 | Rag3nCars | All Rights Reserved</p>
+        </footer>
+
+        <style>
+            *, *::before, *::after {
+                box-sizing: border-box;
+            }
+
+            .navbar {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 60px;
+                background-color: #000000; 
+                z-index: 1000;             
+                box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0 30px;
+            } 
+
+            .nav {
+                display: flex;
+                gap: 25px;
+            } 
+
+            .nav a {
+                text-decoration: none;
+                color: #ffffff;
+                font-weight: 500;
+                margin: 0;
+                top: 0;
+            }
+
+            .nav a:hover {
+             color: rgb(255, 2, 2);
+            }
+
+            h1 {
+                font-weight: 300; 
+                color: #000;
+                border-bottom: 2px solid #000000;
+                padding-bottom: 6px;
+                display: inline-block;
+            } 
+
+            h3 { 
+              display: inline-block;
+              border-bottom: 2px solid #000000;
+              padding-bottom: 6px;
+            }
+
+            main {
+                margin-top: 60px;
+                padding: 20px 30px 40px 30px;
+            } 
+
+            /* Very Thin Outline Box Keeping Existing Colors */
+            .contact-outline-box {
+                display: flex;
+                flex-wrap: wrap;
+                border: 1px solid #000000; /* Very thin 1px border */
+                background-color: transparent; /* Keeps page color unchanged */
+                border-radius: 4px;
+                margin-top: 25px;
+                overflow: hidden;
+            }
+
+            .get-in-touch-side {
+                flex: 1 1 320px;
+                padding: 40px;
+                background-color: transparent;
+            }
+
+            .contact-form-side {
+                flex: 1 1 420px;
+                background-color: #ffffff;
+                color: #000000;
+                padding: 40px;
+                box-sizing: border-box;
+            }
+
+            .contact-form-side h3 {
+                margin: 0 0 22px 0;
+                font-size: 1.4rem;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+            }
+
+            .unified-form {
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .form-group {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .form-group label {
+                margin-bottom: 6px;
+                font-size: 0.85rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+
+            .form-group input,
+            .form-group textarea {
+                width: 100%;
+                padding: 12px 14px;
+                font-size: 0.95rem;
+                font-family: inherit;
+                color: #000000;
+                background-color: #fafafa;
+                border: 1.5px solid #cccccc;
+                border-radius: 4px;
+                box-sizing: border-box;
+                transition: border-color 0.2s ease, background-color 0.2s ease;
+            }  
+
+            .form-group textarea {
+                resize: vertical;
+            }
+
+            .submit-btn {
+                padding: 14px 24px;
+                background-color: #000000;
+                color: #ffffff;
+                border: 1.5px solid #000000;
+                border-radius: 4px;
+                font-size: 0.95rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                cursor: pointer;
+                transition: background-color 0.2s ease, color 0.2s ease;
+            }
+
+            .submit-btn:hover {
+                background-color: #ffffff;
+                color: #000000;
+            }
+
+            .direct-details p {
+                margin: 0 0 10px 0;
+                font-size: 0.95rem;
+            }
+
+            .direct-details a {
+                color: #0a0a0a;
+                text-decoration: none;
+            }
+
+            .direct-details a:hover {
+                text-decoration: underline;
+            }
+
+            .footer-banner {
+                background-color: #000000;
+                color: #ffffff;
+                width: 100%;
+                min-height: 20vh;
+                display: block;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                padding: 25px 20px;
+                box-sizing: border-box;
+                font-family: sans-serif;
+            }
+
+            .banner-content h2 {
+                margin: 0 0 22px 0;
+                font-size: 2.6rem;
+                font-weight: 800;
+                line-height: 1.1;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+            }
+
+            .contact-links {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 24px;
+            }   
+
+            .contact-links a {
+                color: #ffffff;
+                text-decoration: none;
+                font-size: 1rem;
+                font-weight: 500;
+                letter-spacing: 0.5px;
+                transition: opacity 0.2s ease;
+            }
+
+            .contact-links a:hover {
+                opacity: 0.65;
+                text-decoration: underline;
+            }
+
+            .cc {
+                 font-family: Arial, sans-serif;
+            }
+
+            .copyright {
+                 text-align: center;
+            }
+        </style>
+    </body>
+</html>

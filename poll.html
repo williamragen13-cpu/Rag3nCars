@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rag3ncars | Nganya Poll </title>
+    <style>
+        :root {
+            --bg-color: #0b0c10;
+            --card-color: #1f2833;
+            --neon-green: #00ffcc;
+            --neon-pink: #ff007f;
+            --text-color: #ffffff;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .poll-container {
+            width: 100%;
+            max-width: 500px;
+            background: var(--card-color);
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #2f3e46;
+        }
+        .nominee-card { margin-bottom: 20px; }
+        .progress-bar-bg {
+            background-color: #121824;
+            border-radius: 25px;
+            height: 30px;
+            width: 100%;
+            position: relative;
+            cursor: pointer;
+            border: 1px solid #34495e;
+            overflow: hidden;
+        }
+        .progress-bar-fill {
+            background: linear-gradient(90deg, var(--neon-pink), var(--neon-green));
+            height: 100%;
+            width: 0%;
+            transition: width 0.4s ease;
+        }
+        .vote-txt {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+        .info { display: flex; justify-content: space-between; margin-bottom: 5px; font-weight: bold;}
+        .status { text-align: center; color: var(--neon-green); margin-top: 15px; display: none; font-weight: bold;}
+    </style>
+</head>
+<body>
+
+    <h1>Nganya of the Week</h1>
+    <p style="color: #85929E;">Local Demo Station</p>
+
+    <div class="poll-container">
+        <!-- Catalyst -->
+        <div class="nominee-card">
+            <div class="info"><span>Catalyst (Route 111)</span> <span id="pct-catalyst">0%</span></div>
+            <div class="progress-bar-bg" onclick="castLocalVote('catalyst')">
+                <div class="progress-bar-fill" id="bar-catalyst"></div>
+                <span class="vote-txt" id="votes-catalyst">0 votes</span>
+            </div>
+        </div>
+
+        <!-- Phantom -->
+        <div class="nominee-card">
+            <div class="info"><span>Phantom (Route 125)</span> <span id="pct-phantom">0%</span></div>
+            <div class="progress-bar-bg" onclick="castLocalVote('phantom')">
+                <div class="progress-bar-fill" id="bar-phantom"></div>
+                <span class="vote-txt" id="votes-phantom">0 votes</span>
+            </div>
+        </div>
+
+        <div class="status" id="status-msg">Thanks for voting!</div>
+    </div>
+
+    <script>
+        // Track local mock votes using the browser memory
+        let localVotes = JSON.parse(localStorage.getItem('mock_votes')) || { catalyst: 12, phantom: 18 };
+        let userHasVoted = localStorage.getItem('has_voted_local') || false;
+
+        function refreshUI() {
+            let total = localVotes.catalyst + localVotes.phantom;
+            
+            updateNode('catalyst', localVotes.catalyst, total);
+            updateNode('phantom', localVotes.phantom, total);
+
+            if (userHasVoted) {
+                document.getElementById('status-msg').style.display = 'block';
+            }
+        }
+
+        function updateNode(id, votes, total) {
+            document.getElementById(`votes-${id}`).innerText = `${votes} votes`;
+            let pct = total > 0 ? Math.round((votes / total) * 100) : 0;
+            document.getElementById(`pct-${id}`).innerText = `${pct}%`;
+            document.getElementById(`bar-${id}`).style.width = `${pct}%`;
+        }
+
+        function castLocalVote(id) {
+            if (userHasVoted) {
+                alert("You've already voted in this local demo!");
+                return;
+            }
+            
+            localVotes[id]++;
+            userHasVoted = true;
+            
+            localStorage.setItem('mock_votes', JSON.stringify(localVotes));
+            localStorage.setItem('has_voted_local', 'true');
+            
+            refreshUI();
+        }
+
+        // Run on page load
+        refreshUI();
+    </script>
+</body>
+</html>

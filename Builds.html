@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Rag3nCars | Builds</title>
+        <link rel="stylesheet" href="css/builds.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <a href="index.html" class="logo-link">
+                <!-- SVG Image references the newly separated logo-img styling rules -->
+                <img src="images/logo 3 white.svg" alt="Company Name Logo" height="40" width="auto" class="nav-logo" >
+            </a>
+            <div class="nav">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="News.html">News</a>
+                <a href="About.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div> 
+        </nav>
+        
+        <header>
+            <h1 class="tph1">Built Not <span class="highlight">Bought</span></h1>
+            <div class="tpbtn"><button class="btn" onclick="openPostModal()">+ Post Your Build</button></div>
+        </header>
+
+       
+        <main class="container" id="feed"></main>
+
+          <!-- Post New Build Modal -->
+         <div class="modal-overlay" id="postModal">
+         <div class="modal-box">
+         <h2>Share Your Car Build</h2>
+         <form id="buildForm">
+         <div class="form-group">
+          <label>Your Name / Handle</label>
+          <input type="text" id="authorInput" placeholder="e.g. @TurboKen" required />
+         </div>
+         <div class="form-group">
+          <label>Car Title (Year, Make, Model)</label>
+          <input type="text" id="titleInput" placeholder="e.g. 1998 Nissan Silvia S14" required />
+         </div>
+         <div class="form-group">
+          <label>Build Specs & Story</label>
+          <textarea id="descInput" rows="3" placeholder="List mods, engine swaps, suspension, etc..." required></textarea>
+         </div>
+         <div class="form-group">
+          <label>Upload Photos (Select 1 or more — first is main cover)</label>
+          <input type="file" id="photosInput" accept="image/*" multiple required />
+         </div>
+         <div class="form-actions">
+          <button type="button" class="btn btn-secondary" onclick="closePostModal()">Cancel</button>
+          <button type="submit" class="btn">Publish Build</button>
+         </div>
+         </form>
+         </div>
+         </div>
+
+          <!-- Photo Gallery Lightbox Modal -->
+         <div class="modal-overlay" id="galleryModal" onclick="closeGalleryOnBg(event)">
+          <div class="lightbox-content">
+         <button class="close-lightbox" onclick="closeGallery()">&times;</button>
+          <img id="lightboxImg" class="lightbox-img" src="" alt="Car Build Photo" />
+          <div class="lightbox-controls">
+          <button class="btn btn-secondary" onclick="prevPhoto()">&#8592; Prev</button>
+           <span id="photoCounter" class="photo-counter">1 / 1</span>
+         <button class="btn btn-secondary" onclick="nextPhoto()">Next &#8594;</button>
+         </div>
+        </div>
+        </div>
+
+        <script src="js/builds.js"></script>
+        
+        <hr><footer>
+            <p> &copy;2026 Rag3nCars All Rights Reserved</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rag3nCars | Events</title>
+        <link rel="stylesheet" href="css/events.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logo 3 white.svg" alt="Company Name Logo" height="40" class="nav-logo">
+            </a>
+            <div class="nav">
+             <a href="index.html">Home</a>
+             <a href="events.html">Events</a>
+             <a href="News.html">News</a>
+             <a href="About.html">About Us</a>
+             <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="container hero-content">
+            <span class="badge">INSIDE KENYA'S MOTORSPORTS CULTURE </span>
+            <h1>SPREADING JOY TO THE WORLD THROUGH <span class="highlight">CARS</span> </h1>
+            <p>Track rallies, drift battles, and car meets. Browse the calendar and book your entry seamlessly via M-Pesa.</p>
+            <a href="#events" class="btn-primary">Explore Upcoming Events</a>
+            </div>
+        </section>
+
+        <!-- Featured Event (Monetization Slot) -->
+        <section id="featured" class="featured-section">
+         <div class="container">
+            <div class="featured-card">
+                <div class="featured-badge">★ FEATURED EVENT</div>
+                <div class="featured-grid">
+                    <div class="featured-info">
+                        <h2>NAIROBI DRIFT CHAMPIONSHIP 2026</h2>
+                        <p class="meta">📅 Sat, Dec 12 • 📍 Whistling Morans, Athi River</p>
+                        <p class="desc">Watch Kenya's top drift builds battle side-by-side. VIP pit access, food village, and live DJ sets all day.</p>
+                        <div class="price-row">
+                            <span class="price">From KES 1,500</span>
+                            <a href="#book-modal" class="btn-primary">Book via M-Pesa</a>
+                        </div>
+                    </div>
+                    <div class="featured-image">
+                        <!-- Placeholder image - replace with real event poster -->
+                        <img src="images/driftbox.png" alt="Drift Car">
+                    </div>
+                </div>
+            </div>
+         </div>
+        </section>
+
+            <!-- Upcoming Events Grid -->
+        <section id="events" class="events-section">
+            <div class="container">
+                <div class="section-header">
+                  <h2 class="h2">UPCOMING CAR EVENTS</h2>     
+                </div>
+                <div class="events-grid">
+                  <!-- Event Card 1 -->
+                  <article class="event-card">
+                    <div class="card-img">
+                        <span class="category-tag">CAR MEET</span>
+                        <img src="images/tunerfest.JPG" alt="Sunday Car Meet">
+                    </div>
+                    <div class="card-body">
+                        <span class="date">SUN, NOV 29 • 8:00 AM</span>
+                        <h3>Tuner Fest 6.0</h3>
+                        <p class="location">📍 Galleria Mall, Karen</p>
+                        <div class="card-footer">
+                            <span class="ticket-price">KES 800</span>
+                            <a href="#book-modal" class="btn-small">Get Tickets</a>
+                        </div>
+                    </div>
+                 </article>
+
+                 <!-- Event Card 2 -->
+                    <article class="event-card">
+                        <div class="card-img">
+                         <span class="category-tag">Biker</span>
+                         <img src="images/bike.png" alt="4x4 Offroad">
+                        </div>
+                        <div class="card-body">
+                           <span class="date">SAT, Dec 5 • 8:00 AM</span>
+                           <h3>Sleeks Motorsports Drags</h3>
+                           <p class="location">📍 ICD Road</p>
+                        
+                            <div class="card-footer">
+                              <span class="ticket-price">KES 1,000</span>
+                              <a href="#book-modal" class="btn-small">Get Tickets</a>
+                            </div>
+                        </div>
+                    </article>
+
+                         <!-- Event Card 3 -->
+                    <article class="event-card">
+                        <div class="card-img">
+                           <span class="category-tag">Offroad | 4x4</span>
+                           <img src="images/mud4fun.png" alt="Classic Cars">
+                        </div>
+                        <div class="card-body">
+                          <span class="date">SUN, DEC 11 • 11:00 AM</span>
+                          <h3>Mud4Fun 8th edition</h3>
+                          <p class="location">📍THE GARDENS, MOI SOUTH LAKE ROAD,NAIVASHA. </p>
+                            <div class="card-footer">
+                               <span class="ticket-price">KES 3,000</span>
+                               <a href="#book-modal" class="btn-small">RSVP Now</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sponsor Banner (Monetization Slot) -->
+        <section class="sponsor-banner">
+            <div class="container">
+                <p>SPONSORED BY</p>
+                <div class="sponsor-box">
+                 <h3>YOUR GARAGE / PERFORMANCE SHOP AD HERE</h3>
+                 <span>Reach thousands of Kenyan car enthusiasts every week. <a href="#contact">Advertise with us →</a></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pure CSS Ticket Booking Modal (Triggered when clicking Get Tickets) -->
+        <div id="book-modal" class="modal">
+            <div class="modal-content">
+                <a href="#" class="close-btn">&times;</a>
+                <h3>BOOK YOUR TICKET</h3>
+                <p class="modal-subtitle">Instant QR Ticket sent via SMS & Email</p>
+            
+                <form class="booking-form">
+                    <label>Ticket Tier</label>
+                    <select>
+                     <option>Regular Entry - KES 500</option>
+                     <option>VIP Pit Access - KES 1,500</option>
+                     <option>Show Car Display Pass - KES 2,000</option>
+                    </select>
+ 
+                    <label>Full Name</label>
+                    <input type="text" placeholder="e.g. Brian Kamau" required>
+
+                    <label>M-Pesa Phone Number</label>
+                    <input type="tel" placeholder="07XX XXX XXX" required>
+
+                    <div class="fee-summary">
+                       <span>Service Fee (Ticketing):</span>
+                       <span>KES 50</span>
+                    </div>
+
+                    <button type="submit" class="btn-mpesa">Pay with M-Pesa STK Push</button>
+                </form>
+            </div>
+        </div>
+
+       <hr><footer>
+            <p>&copy;2026 Rag3nCars All Rights Reserved</p>
+        </footer>
+    </body>
+</html>

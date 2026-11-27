@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Rag3nCars | Ratings</title>
+        <link rel="stylesheet" href="css/ratings.css" />
+    </head>
+
+    <body>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+            <img src="images/logo 3 white.svg" alt="Company Name Logo" height="40" class="nav-logo">
+            </a>
+            <div class="nav">
+              <a href="index.html">Home</a>
+              <a href="events.html">Events</a>
+              <a href="News.html">News</a>
+              <a href="About.html">About Us</a>
+              <a href="contact.html">Contact Us</a>
+            </div> 
+        </nav>
+
+        <main class="container">
+            <!-- Featured Car of the Week in js -->
+            <section id="cotw-container"></section>
+
+            <button class="btn" onclick="toggleForm()">+ Post Your Build</button>
+
+            <!-- Post a New Build Form -->
+            <section class="submit-section" id="submit-form">
+                <h2>Submit Your Car Build</h2>
+                <form onsubmit="addCarBuild(event)">
+                    <div class="form-grid">
+                      <input type="text" id="carName" placeholder="Car Year, Make & Model (e.g. 1998 Nissan Silvia S14)" required />
+                      <input type="text" id="ownerName" placeholder="Your Username (e.g. @drift_king)" required />
+                      <input type="url" id="carImage" placeholder="Image URL (https://...)" required />
+                    </div>
+                    <textarea id="carMods" rows="2" placeholder="Key Mods (e.g. Garrett G25-660 Turbo, Coilovers, Volk TE37s)" required></textarea>
+                    <br /><br />
+                    <button type="submit" class="btn">Publish Build</button>
+                </form>
+            </section>
+
+            <!-- All Community Builds -->
+           <div class="section-header">
+           <h2 class="h2">Community Builds</h2>
+           <span class="sort-label">Sorted by Most Ratings</span>
+           </div>
+           <section class="builds-grid" id="builds-grid"></section>
+
+            <script src="js/ratings.js"></script>
+           
+        </main>
+        <hr><footer>
+            <p>&copy;2026 | Rag3nCars | All Rights Reserved</p>
+        </footer>
+    </body>
+</html>

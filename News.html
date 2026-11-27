@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rag3nCars | News</title>
+    <link rel="stylesheet" href="css/news.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo 3 white.svg" alt="Company Name Logo" height="40" class="nav-logo">
+        </a>
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="News.html">News</a>
+            <a href="About.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <section class="page-banner">
+        <h1>Top Stories</h1>
+        <p>Bringing the Kenyan Car scene to your step</p>
+    </section>
+
+    <main>
+        <!-- Review cards load here -->
+        <div id="reviews-grid" class="reviews-grid"></div>
+
+        <!-- FULL-SCREEN SPLIT MODAL -->
+        <div id="fullscreen-review-modal" class="fs-modal">
+            <button id="close-fs-modal" class="fs-close-btn">&times; Close Review</button>
+
+            <div class="fs-split-container">
+                <!-- LEFT SIDE: Car Photos -->
+                <div class="fs-gallery-side">
+                    <div class="main-photo-wrapper">
+                        <img id="fs-main-image" src="" alt="Main Car View">
+                    </div>
+                    <div id="fs-thumbnails" class="fs-thumbnails"></div>
+                </div> <!-- <-- FIXED: Closed fs-gallery-side properly -->
+
+                <!-- RIGHT SIDE: Lengthy Review Article -->
+                <div class="fs-article-side">
+                    <span id="fs-badge" class="badge"></span>
+                    <h1 id="fs-title"></h1>
+                    <div id="fs-specs" class="fs-specs-bar"></div>
+                    <div id="fs-article-body" class="fs-article-body"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <hr><footer>
+         <p>&copy;2026 | Rag3nCars | All Rights Reserved</p>
+    </footer>
+
+    <!-- Removed type="module" so it works both locally and on live servers -->
+    <script src="js/news.js"></script>
+</body>
+</html>

@@ -1,0 +1,378 @@
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #ef4444;
+  --accent-hover: #dc2626;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #000000; 
+  z-index: 1000;             
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #f9f9f9;
+  font-weight: 500;
+  margin: 0;
+}
+
+.nav a:hover {
+  color: rgb(255, 2, 2);
+}
+
+body {
+    padding-top: 60px;
+    line-height: 1.5;
+    color: var(--text);
+    background-color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+}
+
+.btn-secondary {
+  background: #272c37;
+  color: var(--text);
+}
+
+.btn-secondary:hover {
+  background: #333947;
+}
+
+/* Main Feed - 90% Width */
+.container {
+  width: 90%;
+  max-width: 1600px;
+  margin: 2rem auto;
+}
+
+/* Side-by-Side Split Card */
+.build-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  min-height: 460px;
+}
+
+/* Left Side: Photo */
+.image-wrapper {
+  position: relative;
+  cursor: pointer;
+  background: #000;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  max-height: 550px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.image-wrapper:hover img {
+  transform: scale(1.02);
+}
+
+.photo-badge {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: rgba(15, 17, 21, 0.85);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  padding: 0.45rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Right Side: Details, Reactions & Comments */
+.build-details {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-left: 1px solid var(--border);
+}
+
+.build-header {
+  margin-bottom: 0.75rem;
+}
+
+.build-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.build-author {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.build-desc {
+  color: #cbd5e1;
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+
+
+/* Interactions Bar */
+.interactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.react-btn {
+  background: #222630;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.4rem 0.75rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all 0.15s;
+}
+
+.react-btn:hover {
+  background: #2c313e;
+}
+
+.react-btn.active {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: var(--accent);
+  color: #fca5a5;
+}
+
+.highlight {
+    color: red;
+}
+
+/* Comments Section */
+.comments-section {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.comments-list {
+  max-height: 180px;
+  overflow-y: auto;
+  margin-bottom: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.no-comments {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.comment-item {
+  background: #12141a;
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+.comment-item strong {
+  color: var(--accent);
+  margin-right: 0.4rem;
+}
+
+.comment-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.comment-form input {
+  flex: 1;
+  background: #12141a;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  outline: none;
+}
+
+.comment-form input:focus {
+  border-color: var(--accent);
+}
+
+ 
+
+/* Responsive Stack on Mobile / Small Screens */
+@media (max-width: 850px) {
+  .build-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Modals (New Post & Lightbox Gallery) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.modal-overlay.open {
+  display: flex;
+}
+
+.modal-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  width: 100%;
+  max-width: 520px;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.modal-box h2 {
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  background: #12141a;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.65rem;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+/* Gallery Lightbox */
+.lightbox-content {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 75vh;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.lightbox-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.photo-counter {
+  font-weight: 600;
+}
+
+.close-lightbox {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.75rem;
+  cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 1.0rem;
+}
+
+.tpbtn {
+    text-align: right;
+}
+
+.tph1 {
+    text-align: center;
+}

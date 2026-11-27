@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Rag3nCars | Q&A</title>
+        <link rel="stylesheet" href="css/Q&A.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+            <img src="images/logo 3 white.svg" alt="Company Name Logo" height="40" width="auto" class="nav-logo">
+            </a>
+            <div class="nav">
+              <a href="index.html">Home</a>
+              <a href="events.html">Events</a>
+              <a href="News.html">News</a>
+              <a href="About.html">About Us</a>
+              <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+
+        <h2>Question And Answer</h2>
+        
+        <main class="container">
+        <!-- Top Question Box with Display Photo -->
+        <section class="question-box" aria-label="Discussion Question">
+            <img src="images/insight.png" alt="Sports car on road" class="question-image"/>
+            <div class="question-content">
+                <div class="question-label">Car Talk • Question of the Week</div>
+                <h1 class="question-text" id="mainQuestion">
+                   The Ultimate Nairobi Daily
+                </h1>
+                <p>If you had KES 1.5M strictly for a Nairobi daily driver (potholes, speed bumps, and Thika Road traffic included), what are you buying and why?"></p>
+            </div>
+        </section>
+
+        <!-- Comment Form -->
+        <section class="comment-form-card" aria-label="Add a Comment">
+            <h2>Share Your Opinion</h2>
+            <form id="commentForm">
+                <div class="form-group">
+                 <input type="text" id="authorInput" placeholder="Your name or car model (optional)" maxlength="60"/>
+                </div>
+                <div class="form-group">
+                   <textarea id="commentInput" placeholder="Drop your take on this..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Post Comment</button>
+            </form>
+        </section>
+
+        <!-- Comments List -->
+        <section aria-label="Comments">
+          <div class="comments-header" id="commentsCount">Comments (0)</div>
+           <div id="commentsList"></div>
+        </section>
+        </main>
+
+        <script src="js/Q&A.js"></script>
+       
+        <hr><footer>
+            <p>&copy;2026 Rag3nCars All Rights Reserved</p>
+        </footer>
+    </body>
+</html>

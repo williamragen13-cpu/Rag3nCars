@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rag3ncars | Spotterfiles</title>
+    <link rel="stylesheet" href="css/spotted.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo 3 white.svg" alt="Company Name Logo" height="40" width="auto" class="nav-logo">
+        </a>
+        <div class="nav">
+          <a href="index.html">Home</a>
+          <a href="events.html">Events</a>
+          <a href="News.html">News</a>
+          <a href="About.html">About Us</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <h1 class="h1tp">Spotter <span class="highlight">Files</span></h1>
+    <p class="ptp">Caught something turning heads on the road?share the moment, and put your best street finds in front of fellow enthusiasts who appreciate the cars just as much as you do.</p>
+    <button class="btn-primary" onclick="openSpotModal()">+ Post Spot</button>
+    
+    <!-- 90% Width Feed -->
+  <main class="feed-container" id="spotFeed"></main>
+
+  <!-- Post a Spotted Car Modal -->
+  <div class="modal-overlay" id="spotModal" onclick="closeModalOnBg(event)">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Post a Spotted Car</h3>
+        <button class="close-btn" onclick="closeSpotModal()">&times;</button>
+      </div>
+      <form id="spotForm">
+        <div class="form-group">
+          <label>Your Handle</label>
+          <input type="text" id="spotUser" placeholder="e.g. @NairobiSpotter" required />
+        </div>
+        <div class="form-group">
+          <label>Location Spotted</label>
+          <input type="text" id="spotLocation" placeholder="e.g. Mombasa Road, Nairobi" required />
+        </div>
+        <div class="form-group">
+          <label>Car & Caption</label>
+          <textarea id="spotCaption" rows="2" placeholder="Spotted this clean R34 GTR flying down the bypass..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label>Upload Car Photo or Video</label>
+          <input type="file" id="spotMedia" accept="image/*,video/*" required />
+        </div>
+        <button type="submit" class="btn-primary full-width">Share Spot</button>
+      </form>
+    </div>
+  </div>
+
+
+<hr><footer>
+    <p>&copy;2026 | Rag3nCars | All Rights Reserved</p>
+</footer>
+<script src="js/spotted.js"></script>
+</body>

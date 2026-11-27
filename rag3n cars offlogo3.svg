@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="228.86357mm"
+   height="45.824799mm"
+   viewBox="0 0 228.86357 45.824799"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <rect
+       x="565.96503"
+       y="578.06403"
+       width="194.92857"
+       height="231.22562"
+       id="rect4" />
+    <rect
+       x="189.55122"
+       y="583.44135"
+       width="309.19705"
+       height="215.0936"
+       id="rect2" />
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(24.416568,-74.608566)">
+    <g
+       id="g9"
+       transform="translate(-5.5529835,6.5329218)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:49.4531px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#090000;stroke-width:1.42743;stroke-dashoffset:73.3266"
+         x="0.32078233"
+         y="107.28603"
+         id="text1"
+         transform="scale(1.0259493,0.97470706)"><tspan
+           id="tspan1"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:49.4531px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:1.42743"
+           x="0.32078233"
+           y="107.28603">  ag n Cars</tspan></text>
+      <text
+         xml:space="preserve"
+         transform="matrix(0.19345725,0,0,0.24060162,28.894718,-72.95942)"
+         id="text2"
+         style="font-size:182.182px;font-family:'Bodoni MT';-inkscape-font-specification:'Bodoni MT, Normal';writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);fill:#000000;stroke:#090000;stroke-width:6.61625;stroke-dashoffset:73.3266"><tspan
+           x="189.55078"
+           y="737.19974"
+           id="tspan3">3</tspan></text>
+      <g
+         id="g8"
+         transform="matrix(0.80523205,0,0,0.93393637,-97.840119,-81.756514)"
+         style="stroke-width:1.15314">
+        <path
+           id="text4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:182.182px;font-family:'Baskerville Old Face';-inkscape-font-specification:'Baskerville Old Face, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4);fill:#000000;stroke:#090000;stroke-width:3.64151;stroke-dashoffset:73.3266"
+           d="m 570.32385,624.00785 v 2.04563 c 3.38033,0.17792 6.13828,0.65192 8.27322,1.42287 2.13495,0.77096 4.00237,2.01676 5.60358,3.73658 1.89773,1.89773 3.17338,4.29918 3.82573,7.20508 0.65234,2.9059 0.97829,7.41375 0.97829,13.52207 v 53.51912 h 19.48134 v -19.44863 h 4.35908 c 2.66869,0 4.92219,0.26637 6.76062,0.80011 1.83843,0.47443 3.55743,1.30497 5.15864,2.49105 3.14312,2.37216 6.6131,6.78985 10.40856,13.25399 3.79546,6.52345 7.56133,14.0256 11.29748,22.50608 l 6.22631,14.14346 c 0.41513,0.88956 1.36387,2.9659 2.84647,6.22763 h 29.53337 v -2.04564 c -2.43146,-0.23721 -4.35807,-0.71259 -5.78136,-1.42424 -1.364,-0.71165 -2.78807,-1.98614 -4.27067,-3.82456 -1.83842,-2.25356 -4.12105,-5.87076 -6.84903,-10.8523 -2.66868,-5.04084 -6.64215,-12.98832 -11.92021,-23.84096 -2.25356,-4.74432 -3.94345,-8.03505 -5.07023,-9.87348 -1.12677,-1.89772 -2.37236,-3.47001 -3.73635,-4.7154 -1.71982,-1.60121 -4.35941,-3.14344 -7.91765,-4.62604 4.32919,-0.94887 7.76911,-1.95698 10.31918,-3.02446 2.60938,-1.06747 4.9822,-2.43075 7.11714,-4.09126 6.99788,-5.57458 10.49602,-12.98795 10.49602,-22.23938 0,-6.22692 -1.63071,-11.68278 -4.89244,-16.3678 -3.20241,-4.74432 -7.73855,-8.30279 -13.60965,-10.67496 -5.21875,-2.07564 -12.42454,-3.32007 -21.61667,-3.7352 -2.25355,-0.0593 -6.96817,-0.0894 -14.14395,-0.0894 z m 38.16216,2.75776 h 3.64699 c 6.34553,0 11.23768,0.41527 14.67732,1.24552 3.43963,0.77095 6.40517,2.16429 8.89594,4.18062 3.20242,2.66869 5.69359,6.07826 7.47272,10.22954 1.83842,4.09198 2.7571,8.48099 2.7571,13.16601 0,8.77699 -3.11301,16.13025 -9.33994,22.06065 -2.78729,2.60938 -5.78194,4.32919 -8.98436,5.15945 -3.14312,0.83026 -8.39223,1.24553 -15.74593,1.24553 h -3.37984 z"
+           transform="matrix(0.54354674,0,0,0.3758962,-210.92878,-73.44695)" />
+        <path
+           id="path8"
+           style="stroke:#090000;stroke-width:1.64603;stroke-dashoffset:73.3266"
+           d="m 115.13845,209.17657 c 0,0 -0.087,-4.876 -2.73064,-6.43253 -2.60428,-1.53334 -10.68928,-1.5407 -10.68928,-1.5407 0,0 7.95929,0.10769 10.55181,-1.37734 2.75154,-1.57608 2.86811,-6.59587 2.86811,-6.59587 0,0 -0.11876,5.01422 2.59316,6.59587 2.63381,1.5361 10.82673,1.37734 10.82673,1.37734 0,0 -8.43426,-0.14065 -11.10168,1.45902 -2.62906,1.57665 -2.31821,6.51421 -2.31821,6.51421 z" />
+      </g>
+      <rect
+         style="fill:#000000;stroke:#090000;stroke-width:1.42743;stroke-dashoffset:73.3266"
+         id="rect8"
+         width="14.804068"
+         height="0.47596994"
+         x="31.379023"
+         y="110.75402" />
+      <rect
+         style="fill:#000000;stroke:#090000;stroke-width:1.42743;stroke-dashoffset:73.3266"
+         id="rect9"
+         width="140.46924"
+         height="0.47596994"
+         x="68.817047"
+         y="110.93371" />
+    </g>
+  </g>
+</svg>
