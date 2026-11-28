@@ -92,7 +92,7 @@
 body {
   background-color: var(--bg);
   color: var(--text);
-  padding-top: 120px;
+  padding-top: 60px;
 }
 
 .btn-primary {
