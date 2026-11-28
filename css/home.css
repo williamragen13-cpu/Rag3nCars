@@ -13,19 +13,31 @@ html, body {
 }
 
 /* 2. NAVBAR */
+/* 1. Prevents padding from making the navbar wider than the screen */
+.navbar, .navbar * {
+  box-sizing: border-box;
+}
+
 .navbar {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  height: 60px;
-  background-color: #000000;
-  z-index: 1000;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  min-height: 60px;          /* Changed from fixed height so it won't slice content */
+  background-color: #000000; 
+  z-index: 1000;             
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 30px;
+  padding: 10px 30px;
+}
+
+/* 2. Keeps the logo intact and prevents squeezing */
+.navbar img, .logo {
+  max-height: 40px;
+  width: auto;
+  flex-shrink: 0;            /* Stops flexbox from crushing or slicing the logo */
 }
 
 .nav {
@@ -38,12 +50,27 @@ html, body {
   color: #f9f9f9;
   font-weight: 500;
   margin: 0;
-  transition: color 0.2s ease;
+  white-space: nowrap;       /* Prevents multi-word links from breaking onto two lines */
 }
 
 .nav a:hover {
   color: rgb(255, 2, 2);
 }
+
+/* 3. Mobile adjustments (screens smaller than 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 15px;      /* Smaller side padding on phones */
+    flex-wrap: wrap;         /* Lets links drop cleanly below the logo if needed */
+    gap: 10px;
+  }
+
+  .nav {
+    gap: 12px;               /* Tighter link spacing for small screens */
+    font-size: 14px;
+  }
+}
+
 
 /* 3. HERO BANNER */
 .banner {
